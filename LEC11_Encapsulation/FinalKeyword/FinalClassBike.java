@@ -1,0 +1,22 @@
+
+package LEC11_Encapsulation.FinalKeyword;
+
+//final class FinalClassBike //nếu dùng final thì không thể tạo thêm class con
+class FinalClassBike { //xoá final
+
+    void run() {
+        System.out.println("running");
+    }
+}
+
+class Honda extends FinalClassBike {
+
+    void run() {
+        System.out.println("running safely with 100kmph");
+    }
+
+    public static void main(String[] args) {
+        Honda honda = new Honda();
+        honda.run();
+    }
+}
